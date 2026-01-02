@@ -1,14 +1,13 @@
-  {
-    "password": ["Trojan-2026"],
-    "local_port": 1080,
-    "remote_addr": "0.0.0.0",
-    "remote_port": 443,
-    "ssl": {
-      "sni": ""
-    },
-    "websocket": {
-      "enabled": true,
-      "path": "/MR_VPN_Mubarak_Ahmed"
-    }
+{
+  "run_type": "server",
+  "local_addr": "0.0.0.0",
+  "local_port": 8080,
+  "password": ["Trojan-2026"],
+  "ssl": {
+    "sni": ""
+  },
+  "websocket": {
+    "enabled": true,
+    "path": "/MR_VPN_Mubarak_Ahmed"
   }
-  
+}
